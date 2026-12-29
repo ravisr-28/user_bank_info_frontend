@@ -1,0 +1,196 @@
+.pageShell {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 18px 14px 86px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionHeading {
+  margin: 2px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.optionPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: var(--bg-pill);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 9px 10px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.optionPill:hover {
+  border-color: var(--accent-blue-bright);
+  background: var(--bg-card-elevated);
+}
+
+.toastSuccess {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+:root[data-theme='dark'] .toastSuccess {
+  color: #6ee7b7;
+}
+
+.toastClose {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.cardList {
+  display: grid;
+  gap: 12px;
+}
+
+.emptyNotice {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.emptyTitle {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.emptySub {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.disclaimerSection {
+  display: grid;
+  gap: 10px;
+}
+
+.disclaimerHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 2px;
+}
+
+.bulbIcon {
+  color: #e11d48;
+  flex-shrink: 0;
+}
+
+.disclaimerTitle {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.disclaimerCard {
+  background: var(--bg-disclaimer);
+  border: 1px solid var(--border-disclaimer);
+  border-radius: var(--radius-lg);
+  padding: 4px 16px;
+}
+
+.disclaimerRow {
+  padding: 10px 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.disclaimerRowBorder {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.bottomNavWrap {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.bottomNav {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg-bottom-nav);
+  border-top: 1px solid var(--border-subtle);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 8px 6px;
+}
+
+.navItem {
+  background: transparent;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: var(--text-bottom-nav);
+  padding: 2px 4px;
+}
+
+.navItem:disabled {
+  cursor: default;
+  opacity: 0.88;
+}
+
+.navItemActive {
+  color: var(--text-bottom-nav-active);
+}
+
+.navLabel {
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}

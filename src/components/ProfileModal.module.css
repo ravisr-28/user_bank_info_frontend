@@ -1,0 +1,113 @@
+.dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 248px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  box-shadow: var(--shadow-popover);
+  padding: 6px 0;
+  z-index: 80;
+}
+
+.userInfoHeader {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 4px;
+}
+
+.userInfoName {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.userInfoEmail {
+  margin: 2px 0 0;
+  font-size: 11px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+
+.menuItem {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-align: left;
+  transition: background-color 0.12s ease;
+}
+
+.menuItem:hover {
+  background: var(--bg-card-elevated);
+}
+
+.menuLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menuIcon {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.menuItemOrange {
+  color: #f97316;
+}
+
+.menuItemOrange .menuIcon {
+  color: #f97316;
+}
+
+.promoBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #1d63f5;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.promoStar {
+  color: #fde047;
+}
+
+.freeTag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #1d63f5;
+}
+
+.notifCount {
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-subtle);
+  margin: 4px 12px;
+}
