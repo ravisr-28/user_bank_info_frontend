@@ -76,13 +76,15 @@ Communicates with the backend endpoints:
 - `GET /api/payments`, `POST /api/payments`, `PUT /api/payments/:id`, `DELETE /api/payments/:id`
 - `GET /api/admin/payments`
 
-## Deployment (Netlify)
+## Deployment (Vercel / Netlify)
 
 1. Push the `frontend/` folder as its own GitHub repository.
-2. Import the repository in **Netlify**:
-   - Build command: `npm run build`
-   - Publish directory: `dist`
-3. Add Environment Variable in Netlify:
-   - `VITE_API_BASE_URL=https://your-backend.vercel.app/api`
-4. Both `netlify.toml` and `public/_redirects` configure the SPA redirect (`/* -> /index.html 200`) so client routes (`/payments`, `/admin`, `/login`) work on refresh.
-5. Ensure the Netlify origin is listed in the backend's `CORS_ORIGINS` env variable.
+2. **Vercel**:
+   - Framework Preset: `Vite` (`npm run build`, output `dist`)
+   - Environment Variable: `VITE_API_BASE_URL=https://your-backend-url/api`
+   - `vercel.json` rewrites all routes (`/(.*) -> /index.html`) so client routes (`/payments`, `/admin`, `/login`) work on refresh.
+3. **Netlify**:
+   - Build command: `npm run build`, Publish directory: `dist`
+   - Environment Variable: `VITE_API_BASE_URL=https://your-backend-url/api`
+   - Both `netlify.toml` and `public/_redirects` configure the SPA redirect (`/* -> /index.html 200`).
+4. Ensure your live frontend origin is listed in the backend's `CORS_ORIGINS` env variable.
